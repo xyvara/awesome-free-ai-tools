@@ -71,6 +71,7 @@ Star counts were verified against GitHub at curation time and rounded down
 |---|---|---|---|
 | [n8n](https://github.com/n8n-io/n8n) ⭐ 215k+ | Visual workflow automation with native AI nodes, 400+ integrations | ✅ Free self-hosted (fair-code) | Fair-code license — free to self-host, not classic open source; cloud is paid. AI nodes need your own model/API key |
 | [Dify](https://github.com/langgenius/dify) ⭐ 163k+ | Build agentic workflows & RAG pipelines in one workspace | ✅ Free self-hosted | Bring your own LLM API key (or local model); cloud tier is paid |
+| [FormPine](https://github.com/qiayanai/formpine) | Prepare survey fields and check a form locally before publishing | ✅ Free local templates and validation (MIT-0) | Requires Node.js and an agent. Hosted use needs OAuth, Free allows 5 published forms. |
 | [Flowise](https://github.com/FlowiseAI/Flowise) ⭐ 55k+ | Drag-and-drop builder for AI agents / LLM flows | ✅ Free self-hosted | Needs an LLM behind it — API key or local model |
 | [Langflow](https://github.com/langflow-ai/langflow) ⭐ 157k+ | Visual builder + deployer for AI agents and workflows | ✅ Free self-hosted | Same deal: the model itself costs money or local GPU |
 
